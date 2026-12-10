@@ -123,45 +123,7 @@ python manage.py runserver
 http://127.0.0.1:8000/
 ```
 
----
-
-# Screenshots
-
-## Home Page
-
-![Home Page](screenshots/Home-page.png)
-
----
-
-## Login Page
-
-![Login Page](screenshots/Login-page.png)
-
----
-
-## Registration Page
-
-![Register Page](screenshots/Register-Page.png)
-
----
-
-## Profile Page
-
-![Profile Page](screenshots/Profile%20page.png)
-
----
-
-## Follow Users Page
-
-![Follow Page](screenshots/follow%20page.png)
-
----
-
-## Likes and Comments
-
-![Likes and Comments](screenshots/Likes%20%26%20cmt.png)
-
----
+--
 
 ## Future Enhancements
 
@@ -172,19 +134,11 @@ http://127.0.0.1:8000/
 - Media Upload Support
 - Friend Recommendation System
 
----
-
-## GitHub Repository
-
-GitHub Link:
-
-https://github.com/sandhi-2503/CodeAlpha_ConnectHub
-
----
+--
 
 ## Author
 
-**Sandhiya S**
+**PRAKASH R**
 
 Developed for the CodeAlpha Internship Program.
 
