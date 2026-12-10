@@ -11,4 +11,12 @@ if os.environ.get('VERCEL') and not Path('/tmp/db.sqlite3').exists():
 
 from django.core.wsgi import get_wsgi_application
 
-app = get_wsgi_application()
+django_app = get_wsgi_application()
+
+
+def app(environ, start_response):
+    path = environ.get('PATH_INFO', '')
+    if path.startswith('/api/index.py'):
+        environ['PATH_INFO'] = path[len('/api/index.py'):] or '/'
+    environ['SCRIPT_NAME'] = ''
+    return django_app(environ, start_response)
