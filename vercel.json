@@ -1,9 +1,15 @@
 {
   "buildCommand": "python manage.py collectstatic --noinput",
-  "rewrites": [
+  "builds": [
     {
-      "source": "/(.*)",
-      "destination": "/api/index.py"
+      "src": "ConnectHub/wsgi.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "ConnectHub/wsgi.py"
     }
   ]
 }
