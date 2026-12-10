@@ -1,16 +1,5 @@
 # 🌐 ConnectHub – Social Media Platform
 
-<p align="center">
-  A Django-based social networking platform to connect, share, and interact.
-</p>
-
-<p align="center">
-  ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
-  ![Django](https://img.shields.io/badge/Django-Web_Framework-green?logo=django)
-  ![Database](https://img.shields.io/badge/Database-SQLite-blue)
-  ![Internship](https://img.shields.io/badge/Internship-CodeAlpha-orange)
-</p>
-
 ## 📌 Project Overview
 
 **ConnectHub** is a full-stack social media web application developed using Python and the Django framework.
